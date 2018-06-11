@@ -4,7 +4,7 @@
 
 如果已安装 3.0 以上 Hexo 版本，请按照以下顺序阅读完成主题安装和配置。
 
-1.安装
-2.配置
-3.常见问题
-4.自定义页面
+1.[安装](./article/install.md)
+2.[配置](./article/config.md)
+3.[常见问题](./article/question.md)
+4.[自定义页面](./article/page.md)
